@@ -7,6 +7,19 @@ I installed a small 30mm tangential blower to circulate air inside the case. It 
 The effect on power handling was measured by feeding DC through the windings on the bench, while blowing air on the outside of the case. Internal motor temperature can be measured by the change in winding resistance (V_at_windings/I) due to temperature (Copper is similar to PT100 RTD type sensor). By keeping R constant i.e the winding temperature , the amount of power for X degrees inside the windings, can be measured blower on and blower off.
 
 
+= Cooling fins =
+I recently added cooling fins. It helps when riding up the hill. Before I installed these fins, the motor was heating to ~ 72 deg C and the motor powered down to ~ 300 Watt as shown above. I will study further, how much it enables one to use higher power when hill climbing. It cost ~ $20 and ~ 10 minutes to install. I used around 60 of 30mmx8mmx8mm Heat Sinks. Please see the photos under
+https://github.com/OpenSourceEBike/TSDZ2_wiki/wiki/roadbike
+
+![image](https://github.com/OpenSourceEBike/TSDZ2_wiki/assets/105815170/1ee0334f-1e08-40b7-b541-f5dac3a9f5a8)
+
+= install 2 front chain rings =
+The motor heats up when climbing hills. I mounted both a 36 teeth chainring and the 52 teeth chainring. However since the chainrings are moved outwards, the front derailleur does not work anymore. There are 2 ways to handle it. Manually change the gear with your hand or feet, which I did for ~ 1000 miles. Then I did the modifications as shown in the picture. I made a modification so that the front derailleur is mounted more outwards. Please see the additional screws at the red square. This is the amount needed. It works fine now and I am very glad.
+![image](https://github.com/OpenSourceEBike/TSDZ2_wiki/assets/105815170/e2e18bcd-6b12-41a5-a4b6-0e997f7029e5)
+
+More info under
+https://github.com/OpenSourceEBike/TSDZ2_wiki/wiki/roadbike
+
 = TSDZ2 motor heat dissipation improvement with thermal grease and pads =
 
 This guide is about improving the cooling of the TSDZ2 engine. It allows to use more continuous power. Reduces the risk of demagnetizing or even burning the engine, but does not prevent it. Installation of the temperature sensor is highly recommended. <br>
