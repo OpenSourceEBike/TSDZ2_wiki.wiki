@@ -1,1 +1,1 @@
-[FLYCUTYCAT is a new tsdz2b version seller with more options](https://flycutycat.com/en/31-tsdz2b-mid-drive-engine)
+* [FLYCUTYCAT is a seller who has all TSD2B versions for option](https://flycutycat.com/en/31-tsdz2b-mid-drive-engine)
