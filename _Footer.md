@@ -1,1 +1,1 @@
-### * [FLYCUTYCAT is a seller who has all TONGSHENG TSDZ2B mid drive for options](https://flycutycat.com/en/31-tsdz2b-mid-drive-engine)
+### * [FLYCUTYCAT is a seller who has all versions of TONGSHENG TSDZ2B mid drive for option](https://flycutycat.com/en/31-tsdz2b-mid-drive-engine)
