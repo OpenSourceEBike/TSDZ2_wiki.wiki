@@ -64,7 +64,7 @@ Steps needed:
 * connect the torque sensor wire to the motor controller but make sure the TSDZ2 motor is disabled with the brakes are pressed and motor assist at 0
 * turn on TSDZ2 on LCD and go to configuration menu, advanced data, and look at torque sensor ADC value
 * you will need to adjust the position of the sensor (that black part) and so you will need to loosen the two small screws, as seen on the following picture
-* move slightly the sensor (from right to left and keep it far from the little magnets) part until you read an ADC value of 100 up to 120 (note that a value under 100 means that probably the sensor is not detecting the little magnets, then you need to move it to lefMy wife TSDZ2t side)
+* move slightly the sensor (from right to left and keep it far from the little magnets) part until you read an ADC value of 100 up to 120 (note that a value under 100 means that probably the sensor is not detecting the little magnets, then you need to move it to left side)
 * now tighten the screws but you will see that probably the ADC value will change as the position of the sensor will change - you need to tighten the screws slowly while keep adjusting the sensor position
 * when the screws are finally tighten, you can test the sensor by doing some light force on the top part, like seen on the picture bellow, where I was using a screw driver (but place it on the right side and apply light force that will make that metal parts flex very little to left side). You should see the ADC values increasing and always go the value you calibrated before in the interval of 100 to 120
 * assemble the torque sensor
